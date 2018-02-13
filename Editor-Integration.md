@@ -61,7 +61,7 @@ If on a regular CLI session you would write
 
 `reruby rename_const Some::Const NewConst`
 
-When integrating can become:
+When integrating this can become:
 
 `reruby rename_const --report json -l some/const.rb:2 NewConst`
 

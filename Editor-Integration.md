@@ -25,7 +25,7 @@ Reruby can output a JSON report with the file operations it has taken, this is
 useful to refresh, close or rename buffers in the editor. An example JSON
 report for a `rename_const` operation:
 
-```{.json}
+```json
 {
   "changed": [
     "lib/reruby/instances_to_readers.rb",

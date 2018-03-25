@@ -52,7 +52,7 @@ report for a `rename_const` operation:
 * `changed`, `removed` and `deleted` are file lists.
 * `renamed` is a list of `[old_file_path, new_file_path]` pairs
 
-You can enable JSON reports with `--report json`. Reports are outputted in
+You can enable JSON reports with `--report json`. Reports are output in
 `STDOUT`, all other messages that Reruby may output go in `STDERR`.
 
 ### Full example
